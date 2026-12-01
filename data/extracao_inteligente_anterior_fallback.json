@@ -295,6 +295,26 @@
       },
       {
         "data": "01 dezembro 2026",
+        "email": "paulofilipemed@gmail.com",
+        "horario": "10:00/16:00",
+        "phone": "(49) 99124-3160",
+        "pos_x": 6169,
+        "profissional": "Paulo Filipe Pereira",
+        "setor": "Serviço de Urgência e Emergência",
+        "tipo_turno": "P3 - REFORÇO"
+      },
+      {
+        "data": "01 dezembro 2026",
+        "email": "erikalbiasoli@gmail.com",
+        "horario": "10:00/16:00",
+        "phone": "(49) 99936-9649",
+        "pos_x": 6169,
+        "profissional": "Erika Luiza Biasoli",
+        "setor": "Serviço de Urgência e Emergência",
+        "tipo_turno": "TRIAGEM"
+      },
+      {
+        "data": "01 dezembro 2026",
         "email": "mariogoto@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99989-0400",
@@ -572,26 +592,6 @@
         "profissional": "Maria Antônia Bortoli Giongo",
         "setor": "Residência de Cirurgia Geral",
         "tipo_turno": "NOITE"
-      },
-      {
-        "data": "01 dezembro 2026",
-        "email": "paulofilipemed@gmail.com",
-        "horario": "10:00/16:00",
-        "phone": "(49) 99124-3160",
-        "pos_x": 6169,
-        "profissional": "Paulo Filipe Pereira",
-        "setor": "Serviço de Urgência e Emergência",
-        "tipo_turno": "P3 - REFORÇO"
-      },
-      {
-        "data": "01 dezembro 2026",
-        "email": "erikalbiasoli@gmail.com",
-        "horario": "10:00/16:00",
-        "phone": "(49) 99936-9649",
-        "pos_x": 6169,
-        "profissional": "Erika Luiza Biasoli",
-        "setor": "Serviço de Urgência e Emergência",
-        "tipo_turno": "TRIAGEM"
       },
       {
         "data": "01 dezembro 2026",
@@ -1794,5 +1794,5 @@
     "total": 101
   },
   "data_backup": "01/12/2026",
-  "hora_backup": "06:56"
+  "hora_backup": "07:47"
 }
