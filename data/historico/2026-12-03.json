@@ -335,6 +335,26 @@
       },
       {
         "data": "03 dezembro 2026",
+        "email": "luisastieler@gmail.com",
+        "horario": "10:00/16:00",
+        "phone": "(55) 99670-6933",
+        "pos_x": 8170,
+        "profissional": "Luisa Cancian Stieler",
+        "setor": "Serviço de Urgência e Emergência",
+        "tipo_turno": "P3 - REFORÇO"
+      },
+      {
+        "data": "03 dezembro 2026",
+        "email": "henrikegandolfi@gmail.com",
+        "horario": "10:00/16:00",
+        "phone": "(49) 38851-1268",
+        "pos_x": 8170,
+        "profissional": "Henrike Nathan Gandolfi",
+        "setor": "Serviço de Urgência e Emergência",
+        "tipo_turno": "TRIAGEM"
+      },
+      {
+        "data": "03 dezembro 2026",
         "email": "mariogoto@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99989-0400",
@@ -735,26 +755,6 @@
       },
       {
         "data": "03 dezembro 2026",
-        "email": "luisastieler@gmail.com",
-        "horario": "10:00/16:00",
-        "phone": "(55) 99670-6933",
-        "pos_x": 8170,
-        "profissional": "Luisa Cancian Stieler",
-        "setor": "Serviço de Urgência e Emergência",
-        "tipo_turno": "P3 - REFORÇO"
-      },
-      {
-        "data": "03 dezembro 2026",
-        "email": "henrikegandolfi@gmail.com",
-        "horario": "10:00/16:00",
-        "phone": "(49) 38851-1268",
-        "pos_x": 8170,
-        "profissional": "Henrike Nathan Gandolfi",
-        "setor": "Serviço de Urgência e Emergência",
-        "tipo_turno": "TRIAGEM"
-      },
-      {
-        "data": "03 dezembro 2026",
         "email": "lkrasniak@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(48) 99994-9854",
@@ -1007,7 +1007,7 @@
     "total": 100
   },
   "data_atualizacao": "03/12/2026",
-  "hora_atualizacao": "06:47",
+  "hora_atualizacao": "07:33",
   "status_atualizacao": "sucesso",
   "ramais_hro": {
     "departments": [
