@@ -5,10 +5,20 @@
     "registros": [
       {
         "data": "08 dezembro 2026",
-        "email": "fogaca@unochapeco.edu.br",
+        "email": "edusavoldi@gmail.com",
         "horario": "19:00/07:00",
-        "phone": "(49) 99987-7255",
-        "pos_x": 1102,
+        "phone": "(47) 99692-5555",
+        "pos_x": 1101,
+        "profissional": "Eduardo Schmidt Savoldi",
+        "setor": "Anestesiologia - Serviço Médico",
+        "tipo_turno": "Plantão"
+      },
+      {
+        "data": "08 dezembro 2026",
+        "email": "edusavoldi@gmail.com",
+        "horario": "19:00/07:00",
+        "phone": "(47) 99692-5555",
+        "pos_x": 1438,
         "profissional": "Tabata Simao Conrado",
         "setor": "Atendimento Pediátrico - Hospitalista e Enfermaria",
         "tipo_turno": "Plantão Pediátrico - Noturno"
@@ -18,7 +28,7 @@
         "email": "fogaca@unochapeco.edu.br",
         "horario": "07:00/07:00",
         "phone": "(49) 99987-7255",
-        "pos_x": 1438,
+        "pos_x": 1774,
         "profissional": "Carlos Fogaça",
         "setor": "Bucomaxilo Sobreaviso",
         "tipo_turno": "Bucomaxilo - Sobreaviso"
@@ -28,7 +38,7 @@
         "email": "sabinobjunior@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(55) 99963-5179",
-        "pos_x": 1775,
+        "pos_x": 2111,
         "profissional": "Sabino Bertão Junior",
         "setor": "Cardiologia - Sobreaviso",
         "tipo_turno": "Sobreaviso Cardiologia"
@@ -38,7 +48,7 @@
         "email": "jonathancaon@yahoo.com.br",
         "horario": "07:00/07:00",
         "phone": "(49) 99145-8511",
-        "pos_x": 2111,
+        "pos_x": 2447,
         "profissional": "Jonathan Caon de Souza",
         "setor": "Cirurgia Geral - Sobreaviso",
         "tipo_turno": "Cirurgia Geral - Sobreaviso"
@@ -48,7 +58,7 @@
         "email": "drleandrot@hotmail.com",
         "horario": "08:00/08:00",
         "phone": "(49) 98807-1429",
-        "pos_x": 2448,
+        "pos_x": 2784,
         "profissional": "Leandro Trevizan",
         "setor": "Cirurgia Pediátrica - Sobreaviso",
         "tipo_turno": "Sobreaviso Cirurgia Pediátrica"
@@ -58,7 +68,7 @@
         "email": "rodrigo@ccto.com.br",
         "horario": "08:00/08:00",
         "phone": "(49) 99156-1330",
-        "pos_x": 2785,
+        "pos_x": 3120,
         "profissional": "Rodrigo  Sponchiado Rocha",
         "setor": "Cirurgia Torácica - Sobreaviso",
         "tipo_turno": "Cirurgia Torácica - Sobreaviso"
@@ -68,7 +78,7 @@
         "email": "leticia_mattiello@hotmail.com",
         "horario": "08:00/08:00",
         "phone": "(49) 99180-9914",
-        "pos_x": 3121,
+        "pos_x": 3457,
         "profissional": "Leticia Mattiello",
         "setor": "Cirurgia Vascular - Sobreaviso",
         "tipo_turno": "Vascular Sobreaviso"
@@ -78,7 +88,7 @@
         "email": "ferscort@gmail.com",
         "horario": "08:00/08:00",
         "phone": "(54) 98152-8500",
-        "pos_x": 3794,
+        "pos_x": 4130,
         "profissional": "Fernanda Scortegagna Annes",
         "setor": "Endoscopia - Sobreaviso",
         "tipo_turno": "Endoscopia - Sobreaviso"
@@ -88,7 +98,7 @@
         "email": "matheusrvieira94@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(41) 99914-0405",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Matheus Ramos Vieira",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Noturno - P1"
@@ -98,7 +108,7 @@
         "email": "gabrielletre@yahoo.com.br",
         "horario": "19:00/07:00",
         "phone": "(49) 99947-3832",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Gabrielle Trevisan",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Noturno - P1"
@@ -108,7 +118,7 @@
         "email": "bernardi.md@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(51) 98404-6578",
-        "pos_x": 4467,
+        "pos_x": 4803,
         "profissional": "Guilherme Luiz de Melo Bernardi",
         "setor": "Hemodinâmica - Sobreaviso Cardiologia",
         "tipo_turno": "Hemodinâmica - Sobreaviso"
@@ -118,7 +128,7 @@
         "email": "gabrielmaxgaio@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(45) 99110-4005",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Gabriel Max Gaio",
         "setor": "Hospitalista",
         "tipo_turno": "Noturno"
@@ -128,7 +138,7 @@
         "email": "marcelo.heinig@gmail.com",
         "horario": "14:00/06:00",
         "phone": "(49) 99101-6806",
-        "pos_x": 5141,
+        "pos_x": 5476,
         "profissional": "Marcelo Eduardo Heinig",
         "setor": "Nefrologia - Sobreaviso",
         "tipo_turno": "Vesp - Noturno"
@@ -138,7 +148,7 @@
         "email": "rafael2cordeiro@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(55) 99686-0661",
-        "pos_x": 5477,
+        "pos_x": 5812,
         "profissional": "Rafael Cordeiro dos Santos",
         "setor": "Neurocirurgia - Sobreaviso",
         "tipo_turno": "Neurocirurgia - Sobreaviso"
@@ -148,7 +158,7 @@
         "email": "alexonuki@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99900-1133",
-        "pos_x": 5814,
+        "pos_x": 6149,
         "profissional": "Clezio Alex Onuki Castro",
         "setor": "Neuroendovascular - Sobreaviso Médico",
         "tipo_turno": "Sobreaviso Neuroendovascular"
@@ -158,7 +168,7 @@
         "email": "sergiosiepko@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99987-6865",
-        "pos_x": 6150,
+        "pos_x": 6485,
         "profissional": "Sergio Francisco Siepko Junior",
         "setor": "Oftalmologia Sobreaviso",
         "tipo_turno": "Sobreaviso Oftalmologia"
@@ -168,7 +178,7 @@
         "email": "Isabelamaranped@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(41) 98706-2929",
-        "pos_x": 6487,
+        "pos_x": 6822,
         "profissional": "Isabela Maran",
         "setor": "Oncologia Pediátrica - Sobreaviso",
         "tipo_turno": "Sobreaviso Oncologia"
@@ -178,7 +188,7 @@
         "email": "chiesarobson@gmail.com",
         "horario": "07:00/00:00",
         "phone": "(55) 98129-0464",
-        "pos_x": 6823,
+        "pos_x": 7158,
         "profissional": "Robson Chiesa",
         "setor": "Ortopedia e Traumatologia",
         "tipo_turno": "Ortopedia Plantão Pronto Socorro"
@@ -188,7 +198,7 @@
         "email": "ligia.oro@unochapeco.edu.br",
         "horario": "19:00/07:00",
         "phone": "(49) 99920-5947",
-        "pos_x": 7160,
+        "pos_x": 7494,
         "profissional": "Ligia Oro",
         "setor": "Residência de Clínica Médica",
         "tipo_turno": "Res. Clínica Médica Noturno"
@@ -198,7 +208,7 @@
         "email": "lucas_madalozzo@hotmail.com",
         "horario": "19:00/07:00",
         "phone": "(54) 99242-8091",
-        "pos_x": 7497,
+        "pos_x": 7831,
         "profissional": "Lucas Madalozzo",
         "setor": "Residência de Cirurgia Geral",
         "tipo_turno": "NOITE"
@@ -208,7 +218,7 @@
         "email": "noskoski.elisa@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(49) 99923-9410",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Elisa Noskoski",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Noturno"
@@ -218,7 +228,7 @@
         "email": "waleska_furini@hotmail.com",
         "horario": "19:00/07:00",
         "phone": "(49) 99923-9410",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Waleska Furini",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Noturno"
@@ -228,7 +238,7 @@
         "email": "izadoraasulzbacher@gmail.com",
         "horario": "16:00/00:00",
         "phone": "(51) 99820-8372",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Izadora Valdameri Sulzbacher",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P3 - REFORÇO"
@@ -238,7 +248,7 @@
         "email": "mateus_provim@hotmail.com",
         "horario": "18:00/00:00",
         "phone": "(49) 98808-5367",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Mateus Henrique Provim",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P4 - REFORÇO"
@@ -248,7 +258,7 @@
         "email": "mspfaffenzeller@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(48) 98415-0811",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Marta Schmidt Pfaffenzeller",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P1 - EMERGÊNCIA"
@@ -258,7 +268,7 @@
         "email": "leonizenevicz@yahoo.com.br",
         "horario": "19:00/07:00",
         "phone": "(49) 99987-1414",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Walter Ferreira dos Santos",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P2 - PRONTO ATENDIMENTO"
@@ -268,7 +278,7 @@
         "email": "mariogoto@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99989-0400",
-        "pos_x": 8506,
+        "pos_x": 8840,
         "profissional": "Mario Goto",
         "setor": "Transplante - Sobreaviso Cirurgia",
         "tipo_turno": "Cirurgia Geral - 1"
@@ -278,7 +288,7 @@
         "email": "thiagoreck@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99976-9191",
-        "pos_x": 8506,
+        "pos_x": 8840,
         "profissional": "Thiago Felippe Reck",
         "setor": "Transplante - Sobreaviso Cirurgia",
         "tipo_turno": "Cirurgia Geral - 2"
@@ -288,7 +298,7 @@
         "email": "julianourochapeco@gmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99157-0907",
-        "pos_x": 8506,
+        "pos_x": 8840,
         "profissional": "Juliano Ferneda",
         "setor": "Transplante - Sobreaviso Cirurgia",
         "tipo_turno": "Urologia"
@@ -297,8 +307,8 @@
         "data": "08 dezembro 2026",
         "email": "zorzettoj@bol.com.br",
         "horario": "18:30/07:30",
-        "phone": "(49) 99987-7255",
-        "pos_x": 8843,
+        "phone": "(47) 99692-5555",
+        "pos_x": 9177,
         "profissional": "João Roberto Munhoz Zorzetto",
         "setor": "Ultrassonografia - Sobreaviso",
         "tipo_turno": "Ultrassonografia - Sobreaviso"
@@ -308,7 +318,7 @@
         "email": "fernandafornari@yahoo.com.br",
         "horario": "19:00/07:00",
         "phone": "(49) 99107-9720",
-        "pos_x": 9179,
+        "pos_x": 9513,
         "profissional": "Fernanda Fornari",
         "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
         "tipo_turno": "Plantão - Noturno"
@@ -318,7 +328,7 @@
         "email": "matheusbrock@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(49) 98856-4909",
-        "pos_x": 9516,
+        "pos_x": 9850,
         "profissional": "Matheus De Oliveira Brock",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
         "tipo_turno": "Noturno"
@@ -328,7 +338,7 @@
         "email": "guiligomes@outlook.com",
         "horario": "19:00/07:00",
         "phone": "(54) 99198-4729",
-        "pos_x": 9853,
+        "pos_x": 10186,
         "profissional": "Guilherme Assoni Gomes",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
         "tipo_turno": "Noturno"
@@ -338,27 +348,27 @@
         "email": "thiagomuniz@msn.com",
         "horario": "19:00/07:00",
         "phone": "(49) 98402-6207",
-        "pos_x": 10189,
+        "pos_x": 10523,
         "profissional": "Thiago Muniz de Lima",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
         "tipo_turno": "Noturno"
       },
       {
         "data": "08 dezembro 2026",
-        "email": "fogaca@unochapeco.edu.br",
+        "email": "edusavoldi@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(41) 99968-0428",
-        "pos_x": 10526,
+        "pos_x": 10859,
         "profissional": "Eduardo Adratt",
         "setor": "Unidade de Terapia Intensiva (UTI) Neonatal - Plantão",
         "tipo_turno": "Noturno"
       },
       {
         "data": "08 dezembro 2026",
-        "email": "fogaca@unochapeco.edu.br",
+        "email": "edusavoldi@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(95) 99135-6300",
-        "pos_x": 10862,
+        "pos_x": 11196,
         "profissional": "Silvia Garcia Ambrosio",
         "setor": "Unidade de Terapia Intensiva (UTI) Pediátrica",
         "tipo_turno": "Plantão Noturno"
@@ -368,7 +378,7 @@
         "email": "seidlercesar@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(49) 98808-0201",
-        "pos_x": 11199,
+        "pos_x": 11532,
         "profissional": "Cesar Augusto Seidler Junior",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto IV",
         "tipo_turno": "Plantão Noturno"
@@ -378,7 +388,7 @@
         "email": "vinirubin@hotmail.com",
         "horario": "07:00/07:00",
         "phone": "(49) 99150-0270",
-        "pos_x": 11535,
+        "pos_x": 11869,
         "profissional": "Vinicius Rubin",
         "setor": "Urologia Sobreaviso",
         "tipo_turno": "Sobreaviso Urologia"
@@ -398,7 +408,7 @@
         "email": "Isabelamaranped@gmail.com",
         "horario": "08:00/12:00",
         "phone": "(41) 98706-2929",
-        "pos_x": 429,
+        "pos_x": 428,
         "profissional": "Isabela Maran",
         "setor": "Ambulatório De Oncologia Pediátrica",
         "tipo_turno": "Ambulatório de Oncologia"
@@ -408,7 +418,7 @@
         "email": "Patricialima1407@gmail.com",
         "horario": "09:00/13:00",
         "phone": "(49) 99116-3404",
-        "pos_x": 429,
+        "pos_x": 428,
         "profissional": "Patricia Carla De Lima",
         "setor": "Ambulatório De Oncologia Pediátrica",
         "tipo_turno": "Ambulatório de Oncologia - Matutino"
@@ -418,7 +428,7 @@
         "email": "Isabelamaranped@gmail.com",
         "horario": "13:00/17:00",
         "phone": "(41) 98706-2929",
-        "pos_x": 429,
+        "pos_x": 428,
         "profissional": "Isabela Maran",
         "setor": "Ambulatório De Oncologia Pediátrica",
         "tipo_turno": "Ambulatório de Oncologia"
@@ -435,10 +445,30 @@
       },
       {
         "data": "08 dezembro 2026",
+        "email": "rodneilima@gmail.com",
+        "horario": "07:00/13:00",
+        "phone": "(49) 99117-6461",
+        "pos_x": 1101,
+        "profissional": "Rodnei Cabral Lima",
+        "setor": "Anestesiologia - Serviço Médico",
+        "tipo_turno": "Plantão"
+      },
+      {
+        "data": "08 dezembro 2026",
+        "email": "raquel_schneider_12@hotmail.com",
+        "horario": "13:00/19:00",
+        "phone": "(49) 99922-9265",
+        "pos_x": 1101,
+        "profissional": "Raquel Schneider Feliciani",
+        "setor": "Anestesiologia - Serviço Médico",
+        "tipo_turno": "Plantão"
+      },
+      {
+        "data": "08 dezembro 2026",
         "email": "fabischeffer@hotmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99136-6431",
-        "pos_x": 1102,
+        "pos_x": 1438,
         "profissional": "Tabata Simao Conrado",
         "setor": "Atendimento Pediátrico - Hospitalista e Enfermaria",
         "tipo_turno": "Plantão Pediátrico - Matutino"
@@ -448,7 +478,7 @@
         "email": "fabischeffer@hotmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99136-6431",
-        "pos_x": 1102,
+        "pos_x": 1438,
         "profissional": "Tabata Simao Conrado",
         "setor": "Atendimento Pediátrico - Hospitalista e Enfermaria",
         "tipo_turno": "Plantão Pediátrico - Vespertino"
@@ -458,7 +488,7 @@
         "email": "andre@reumatologiachapeco.com.br",
         "horario": "08:00/11:00",
         "phone": "(49) 98807-4637",
-        "pos_x": 3458,
+        "pos_x": 3793,
         "profissional": "Andre Luiz Bortoluzzi",
         "setor": "Clínica Médica",
         "tipo_turno": "Rotina Clínica Médica - Matutino"
@@ -468,7 +498,7 @@
         "email": "bianca.geriatra@gmail.com",
         "horario": "08:00/11:00",
         "phone": "(54) 98103-8771",
-        "pos_x": 3458,
+        "pos_x": 3793,
         "profissional": "Bianca Valandro",
         "setor": "Clínica Médica",
         "tipo_turno": "Rotina Clínica Médica - Matutino"
@@ -478,7 +508,7 @@
         "email": "Samantha.aspiazu@gmail.com",
         "horario": "08:00/11:00",
         "phone": "(54) 99982-3380",
-        "pos_x": 3458,
+        "pos_x": 3793,
         "profissional": "Samantha de Aspiazu Damiani",
         "setor": "Clínica Médica",
         "tipo_turno": "Rotina Clínica Médica - Matutino"
@@ -488,7 +518,7 @@
         "email": "emanuelfelipe1@gmail.com",
         "horario": "08:00/11:00",
         "phone": "(49) 98900-6161",
-        "pos_x": 3458,
+        "pos_x": 3793,
         "profissional": "Emanuel Felipe Vieira Luz",
         "setor": "Clínica Médica",
         "tipo_turno": "Rotina Clínica Médica - Matutino"
@@ -498,7 +528,7 @@
         "email": "williandidomenico@gmail.com",
         "horario": "13:00/16:00",
         "phone": "(49) 99191-2248",
-        "pos_x": 3458,
+        "pos_x": 3793,
         "profissional": "Willian Di Domenico",
         "setor": "Clínica Médica",
         "tipo_turno": "Rotina Clínica Médica - Vespertino"
@@ -508,7 +538,7 @@
         "email": "macascaes@hotmail.com",
         "horario": "07:00/13:00",
         "phone": "(48) 99115-1002",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Maisa Miranda Cascaes",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Matutino - P1"
@@ -518,7 +548,7 @@
         "email": "srebelatto@unochapeco.edu.br",
         "horario": "07:00/13:00",
         "phone": "(49) 99914-8587",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Shayane Luiza Rebelatto",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Matutino - P2"
@@ -528,7 +558,7 @@
         "email": "macascaes@hotmail.com",
         "horario": "13:00/19:00",
         "phone": "(48) 99115-1002",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Maisa Miranda Cascaes",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Vespertino - P1"
@@ -538,7 +568,7 @@
         "email": "srebelatto@unochapeco.edu.br",
         "horario": "13:00/19:00",
         "phone": "(49) 99914-8587",
-        "pos_x": 4131,
+        "pos_x": 4466,
         "profissional": "Shayane Luiza Rebelatto",
         "setor": "Ginecologia e Obstetrícia - Plantão",
         "tipo_turno": "Plantão Vespertino - P2"
@@ -548,7 +578,7 @@
         "email": "bmello331@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(46) 99921-4360",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Bruna Regina Marinho de Mello",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Comanejo Matutino"
@@ -558,7 +588,7 @@
         "email": "emanuelfelipe1@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 98900-6161",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Emanuel Felipe Vieira Luz",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Comanejo Matutino"
@@ -568,7 +598,7 @@
         "email": "samuel_coelho@unochapeco.edu.br",
         "horario": "07:00/13:00",
         "phone": "(49) 99966-8824",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Samuel Teixeira Coelho",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Urgência Matutino"
@@ -578,7 +608,7 @@
         "email": "bmello331@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(46) 99921-4360",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Bruna Regina Marinho de Mello",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Comanejo Vespertino"
@@ -588,7 +618,7 @@
         "email": "emanuelfelipe1@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98900-6161",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "Emanuel Felipe Vieira Luz",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Comanejo Vespertino"
@@ -598,7 +628,7 @@
         "email": "joaohperes@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99835-1563",
-        "pos_x": 4804,
+        "pos_x": 5139,
         "profissional": "João Henrique Peres",
         "setor": "Hospitalista",
         "tipo_turno": "Hospitalista Urgência Vespertino"
@@ -608,7 +638,7 @@
         "email": "marina.omoschetta@gmail.com",
         "horario": "06:00/14:00",
         "phone": "(49) 99987-7277",
-        "pos_x": 5141,
+        "pos_x": 5476,
         "profissional": "Marina Oliboni Moschetta",
         "setor": "Nefrologia - Sobreaviso",
         "tipo_turno": "Matutino"
@@ -618,7 +648,7 @@
         "email": "Isabelamaranped@gmail.com",
         "horario": "07:00/08:00",
         "phone": "(41) 98706-2929",
-        "pos_x": 6487,
+        "pos_x": 6822,
         "profissional": "Isabela Maran",
         "setor": "Oncologia Pediátrica - Sobreaviso",
         "tipo_turno": "Sobre Aviso Oncologia"
@@ -628,7 +658,7 @@
         "email": "Isabelamaranped@gmail.com",
         "horario": "17:00/19:00",
         "phone": "(41) 98706-2929",
-        "pos_x": 6487,
+        "pos_x": 6822,
         "profissional": "Isabela Maran",
         "setor": "Oncologia Pediátrica - Sobreaviso",
         "tipo_turno": "Sobreaviso Oncologia"
@@ -638,7 +668,7 @@
         "email": "chiesarobson@gmail.com",
         "horario": "00:00/07:00",
         "phone": "(55) 98129-0464",
-        "pos_x": 6823,
+        "pos_x": 7158,
         "profissional": "Robson Chiesa",
         "setor": "Ortopedia e Traumatologia",
         "tipo_turno": "Ortopedia Sobreaviso  - Equipe 2"
@@ -648,7 +678,7 @@
         "email": "mauricio.stt@unochapeco.edu.br",
         "horario": "07:00/19:00",
         "phone": "(49) 99998-7498",
-        "pos_x": 6823,
+        "pos_x": 7158,
         "profissional": "Mauricio Hoffmann Sanagiotto",
         "setor": "Ortopedia e Traumatologia",
         "tipo_turno": "Ortopedia Plantão Diurno Centro Cirúrgico"
@@ -658,7 +688,7 @@
         "email": "feh_zancan@hotmail.com",
         "horario": "07:00/19:00",
         "phone": "(49) 99126-9684",
-        "pos_x": 7160,
+        "pos_x": 7494,
         "profissional": "Fernanda Trevisan Zancan",
         "setor": "Residência de Clínica Médica",
         "tipo_turno": "Res. Clínica Médica"
@@ -668,7 +698,7 @@
         "email": "nauradanielimarcon@gmail.com",
         "horario": "07:00/19:00",
         "phone": "(54) 99971-7583",
-        "pos_x": 7497,
+        "pos_x": 7831,
         "profissional": "Naura Danieli Marcon",
         "setor": "Residência de Cirurgia Geral",
         "tipo_turno": "DIA"
@@ -678,7 +708,7 @@
         "email": "lautolotti@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99835-4105",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Laura Tolotti",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Manhã"
@@ -688,7 +718,7 @@
         "email": "nkarolrech@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99835-4105",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Nathália Karolina Rech",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Manhã"
@@ -698,7 +728,7 @@
         "email": "lautolotti@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99835-4105",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Laura Tolotti",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Tarde"
@@ -708,7 +738,7 @@
         "email": "nkarolrech@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99835-4105",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Nathália Karolina Rech",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Tarde"
@@ -718,7 +748,7 @@
         "email": "karolaynebrandalise@hotmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99903-9552",
-        "pos_x": 7833,
+        "pos_x": 8167,
         "profissional": "Karolayne Brandalise",
         "setor": "Residência de Ginecologia e Obstetrícia",
         "tipo_turno": "Tarde"
@@ -728,7 +758,7 @@
         "email": "eliana.iora.schneider@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99953-7825",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Eliana Iora Schneider",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P1 - EMERGÊNCIA"
@@ -738,7 +768,7 @@
         "email": "jmnegretto@hotmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99155-1711",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Joao Marcos Negretto",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P2 - PRONTO ATENDIMENTO"
@@ -748,7 +778,7 @@
         "email": "marialuizahensel@gmail.com",
         "horario": "08:00/09:00",
         "phone": "(21) 99923-1486",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Maria Luiza Hensel",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "COORDENAÇÃO"
@@ -758,7 +788,7 @@
         "email": "marialuizahensel@gmail.com",
         "horario": "09:00/18:00",
         "phone": "(21) 99923-1486",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Maria Luiza Hensel",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "EMERGÊNCIA - LÍDER"
@@ -768,7 +798,7 @@
         "email": "ligia.oro@unochapeco.edu.br",
         "horario": "09:00/18:00",
         "phone": "(49) 99920-5947",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Ligia Oro",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "RESIDENTE CLÍNICA MÉDICA"
@@ -778,7 +808,7 @@
         "email": "izadoraasulzbacher@gmail.com",
         "horario": "10:00/16:00",
         "phone": "(51) 99820-8372",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Izadora Valdameri Sulzbacher",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P3 - REFORÇO"
@@ -788,7 +818,7 @@
         "email": "brenda.capra@gmail.com",
         "horario": "10:00/16:00",
         "phone": "(55) 99673-6272",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Brenda Lesley Alves Capra",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "TRIAGEM"
@@ -798,7 +828,7 @@
         "email": "lkrasniak@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(48) 99994-9854",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Lais Cristine Krasniak",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P1 - EMERGÊNCIA"
@@ -808,7 +838,7 @@
         "email": "vane.kerkhoff@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98820-4697",
-        "pos_x": 8170,
+        "pos_x": 8504,
         "profissional": "Vanessa Vitoria Kerkhoff",
         "setor": "Serviço de Urgência e Emergência",
         "tipo_turno": "P2 - PRONTO ATENDIMENTO"
@@ -818,7 +848,7 @@
         "email": "fernandafornari@yahoo.com.br",
         "horario": "07:00/13:00",
         "phone": "(49) 99107-9720",
-        "pos_x": 9179,
+        "pos_x": 9513,
         "profissional": "Fernanda Fornari",
         "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
         "tipo_turno": "Plantão - Matutino"
@@ -828,7 +858,7 @@
         "email": "marciambergamo@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99977-7647",
-        "pos_x": 9179,
+        "pos_x": 9513,
         "profissional": "Marcia de Menezes Bergamo",
         "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
         "tipo_turno": "Rotina UCIN - Matutino"
@@ -838,7 +868,7 @@
         "email": "marciambergamo@gmail.com",
         "horario": "13:00/17:00",
         "phone": "(49) 99977-7647",
-        "pos_x": 9179,
+        "pos_x": 9513,
         "profissional": "Marcia de Menezes Bergamo",
         "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
         "tipo_turno": "Rotina UCIN - Vespertino"
@@ -848,7 +878,7 @@
         "email": "lisebeatriz@yahoo.com.br",
         "horario": "13:00/19:00",
         "phone": "(41) 99951-6066",
-        "pos_x": 9179,
+        "pos_x": 9513,
         "profissional": "Lisane Beatriz Giacomossi",
         "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
         "tipo_turno": "Plantão - Vespertino"
@@ -858,7 +888,7 @@
         "email": "debora_decesaro@unochapeco.edu.br",
         "horario": "07:00/13:00",
         "phone": "(49) 98812-1441",
-        "pos_x": 9516,
+        "pos_x": 9850,
         "profissional": "Debora De Cesaro Rossetto",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
         "tipo_turno": "Matutino"
@@ -868,7 +898,7 @@
         "email": "adelainemarilia@gmail.com",
         "horario": "09:00/15:00",
         "phone": "(49) 98844-0377",
-        "pos_x": 9516,
+        "pos_x": 9850,
         "profissional": "Adelaine Marilia Pinheiro",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
         "tipo_turno": "Rotina"
@@ -878,7 +908,7 @@
         "email": "adelainemarilia@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98844-0377",
-        "pos_x": 9516,
+        "pos_x": 9850,
         "profissional": "Adelaine Marilia Pinheiro",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
         "tipo_turno": "Vespertino"
@@ -888,7 +918,7 @@
         "email": "allands@unochapeco.edu.br",
         "horario": "07:00/13:00",
         "phone": "(49) 99903-2582",
-        "pos_x": 9853,
+        "pos_x": 10186,
         "profissional": "Allan Douglas Santos",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
         "tipo_turno": "Matutino"
@@ -898,7 +928,7 @@
         "email": "menegatvc@hotmail.com",
         "horario": "07:00/13:00",
         "phone": "(54) 99941-5847",
-        "pos_x": 9853,
+        "pos_x": 10186,
         "profissional": "Vinícius Colle Menegat",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
         "tipo_turno": "Rotina"
@@ -908,7 +938,7 @@
         "email": "matheusbrock@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98856-4909",
-        "pos_x": 9853,
+        "pos_x": 10186,
         "profissional": "Matheus De Oliveira Brock",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
         "tipo_turno": "Vespertino"
@@ -918,7 +948,7 @@
         "email": "julianauknorst@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99158-8518",
-        "pos_x": 10189,
+        "pos_x": 10523,
         "profissional": "Juliana Ulsenheimer Knorst",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
         "tipo_turno": "Matutino"
@@ -928,7 +958,7 @@
         "email": "thiagomuniz@msn.com",
         "horario": "09:00/15:00",
         "phone": "(49) 98402-6207",
-        "pos_x": 10189,
+        "pos_x": 10523,
         "profissional": "Thiago Muniz de Lima",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
         "tipo_turno": "Rotina"
@@ -938,7 +968,7 @@
         "email": "thiagomuniz@msn.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98402-6207",
-        "pos_x": 10189,
+        "pos_x": 10523,
         "profissional": "Thiago Muniz de Lima",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
         "tipo_turno": "Vespertino"
@@ -948,7 +978,7 @@
         "email": "lisebeatriz@yahoo.com.br",
         "horario": "07:00/12:00",
         "phone": "(41) 99951-6066",
-        "pos_x": 10526,
+        "pos_x": 10859,
         "profissional": "Lisane Beatriz Giacomossi",
         "setor": "Unidade de Terapia Intensiva (UTI) Neonatal - Plantão",
         "tipo_turno": "Rotina"
@@ -958,7 +988,7 @@
         "email": "lisebeatriz@yahoo.com.br",
         "horario": "07:00/13:00",
         "phone": "(41) 99968-0428",
-        "pos_x": 10526,
+        "pos_x": 10859,
         "profissional": "Eduardo Adratt",
         "setor": "Unidade de Terapia Intensiva (UTI) Neonatal - Plantão",
         "tipo_turno": "Matutino"
@@ -968,7 +998,7 @@
         "email": "lisebeatriz@yahoo.com.br",
         "horario": "13:00/19:00",
         "phone": "(41) 99968-0428",
-        "pos_x": 10526,
+        "pos_x": 10859,
         "profissional": "Eduardo Adratt",
         "setor": "Unidade de Terapia Intensiva (UTI) Neonatal - Plantão",
         "tipo_turno": "Vespertino"
@@ -978,7 +1008,7 @@
         "email": "fabischeffer@hotmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 98923-2332",
-        "pos_x": 10862,
+        "pos_x": 11196,
         "profissional": "Aline Luciana Casagrande Mantovani",
         "setor": "Unidade de Terapia Intensiva (UTI) Pediátrica",
         "tipo_turno": "Plantão Matutino"
@@ -988,7 +1018,7 @@
         "email": "fabischeffer@hotmail.com",
         "horario": "07:00/15:00",
         "phone": "(35) 99192-9393",
-        "pos_x": 10862,
+        "pos_x": 11196,
         "profissional": "Antonio Carlos Andrade Pontes",
         "setor": "Unidade de Terapia Intensiva (UTI) Pediátrica",
         "tipo_turno": "Médico Rotineiro I"
@@ -998,7 +1028,7 @@
         "email": "fabischeffer@hotmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 98923-2332",
-        "pos_x": 10862,
+        "pos_x": 11196,
         "profissional": "Aline Luciana Casagrande Mantovani",
         "setor": "Unidade de Terapia Intensiva (UTI) Pediátrica",
         "tipo_turno": "Plantão Vespertino"
@@ -1008,7 +1038,7 @@
         "email": "dr.jourdangustavo@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(49) 99126-8588",
-        "pos_x": 11199,
+        "pos_x": 11532,
         "profissional": "Arnaldo Gustavo Jourdan",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto IV",
         "tipo_turno": "Plantão Matutino"
@@ -1018,7 +1048,7 @@
         "email": "szepilowsk@gmail.com",
         "horario": "09:00/15:00",
         "phone": "(48) 98821-0652",
-        "pos_x": 11199,
+        "pos_x": 11532,
         "profissional": "Maiara Szepilowski Bampi",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto IV",
         "tipo_turno": "Rotineiro Semanal"
@@ -1028,13 +1058,13 @@
         "email": "priscila.domingos95@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(49) 99142-4137",
-        "pos_x": 11199,
+        "pos_x": 11532,
         "profissional": "Priscila Domingos",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto IV",
         "tipo_turno": "Plantão Vespertino"
       }
     ],
-    "total": 103
+    "total": 106
   },
   "anterior": {
     "data": "07 dezembro 2026",
@@ -2034,5 +2064,5 @@
     "total": 99
   },
   "data_backup": "08/12/2026",
-  "hora_backup": "17:45"
+  "hora_backup": "18:33"
 }
