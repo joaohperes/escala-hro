@@ -5,6 +5,16 @@
     "registros": [
       {
         "data": "12 dezembro 2026",
+        "email": "fabiban@yahoo.com.br",
+        "horario": "08:00/13:00",
+        "phone": "(49) 99917-5310",
+        "pos_x": 92,
+        "profissional": "Fabiele Ogliari Bandeira",
+        "setor": "Alojamento Conjunto",
+        "tipo_turno": "Rotina - Alojamento Conjunto - Final de Semana"
+      },
+      {
+        "data": "12 dezembro 2026",
         "email": "guilherme.barreto23@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(51) 99299-5196",
@@ -42,6 +52,46 @@
         "profissional": "Fabio Luis Rockenbach",
         "setor": "Cirurgia Geral - Sobreaviso",
         "tipo_turno": "Cirurgia Geral - Sobreaviso"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "rfilipak@uol.com.br",
+        "horario": "08:00/08:00",
+        "phone": "(49) 99987-1234",
+        "pos_x": 1777,
+        "profissional": "Ricardo Marcelus Araujo Filipak",
+        "setor": "Cirurgia Pediátrica - Sobreaviso",
+        "tipo_turno": "Sobreaviso Cirurgia Pediátrica"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "rodrigo@ccto.com.br",
+        "horario": "08:00/08:00",
+        "phone": "(49) 99156-1330",
+        "pos_x": 2113,
+        "profissional": "Rodrigo  Sponchiado Rocha",
+        "setor": "Cirurgia Torácica - Sobreaviso",
+        "tipo_turno": "Cirurgia Torácica - Sobreaviso"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "leticia_mattiello@hotmail.com",
+        "horario": "08:00/08:00",
+        "phone": "(49) 99180-9914",
+        "pos_x": 2450,
+        "profissional": "Leticia Mattiello",
+        "setor": "Cirurgia Vascular - Sobreaviso",
+        "tipo_turno": "Vascular Sobreaviso"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "ferscort@gmail.com",
+        "horario": "08:00/08:00",
+        "phone": "(54) 98152-8500",
+        "pos_x": 2787,
+        "profissional": "Fernanda Scortegagna Annes",
+        "setor": "Endoscopia - Sobreaviso",
+        "tipo_turno": "Endoscopia - Sobreaviso"
       },
       {
         "data": "12 dezembro 2026",
@@ -247,21 +297,11 @@
         "data": "12 dezembro 2026",
         "email": "zorzettoj@bol.com.br",
         "horario": "07:30/07:30",
-        "phone": "(51) 99299-5196",
+        "phone": "(49) 99917-5310",
         "pos_x": 7841,
         "profissional": "João Roberto Munhoz Zorzetto",
         "setor": "Ultrassonografia - Sobreaviso",
         "tipo_turno": "Ultrassonografia - Sobreaviso Final de Semana"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "fabiban@yahoo.com.br",
-        "horario": "07:00/08:00",
-        "phone": "(49) 99917-5310",
-        "pos_x": 8178,
-        "profissional": "Fabiele Ogliari Bandeira",
-        "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
-        "tipo_turno": "Rotina UCIN - Finais de Semana Matutino"
       },
       {
         "data": "12 dezembro 2026",
@@ -285,16 +325,6 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "thiagomuniz@msn.com",
-        "horario": "07:30/08:30",
-        "phone": "(49) 98402-6207",
-        "pos_x": 8515,
-        "profissional": "Thiago Muniz de Lima",
-        "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
-        "tipo_turno": "Rotina Matutino - Final de Semana"
-      },
-      {
-        "data": "12 dezembro 2026",
         "email": "sabinobjunior@gmail.com",
         "horario": "07:00/13:00",
         "phone": "(55) 99963-5179",
@@ -312,6 +342,16 @@
         "profissional": "Claudio Quinan Balestrin Neto",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
         "tipo_turno": "Matutino"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "thiagomuniz@msn.com",
+        "horario": "09:30/10:30",
+        "phone": "(49) 98402-6207",
+        "pos_x": 9188,
+        "profissional": "Thiago Muniz de Lima",
+        "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
+        "tipo_turno": "Rotina Matutino - Final de Semana"
       },
       {
         "data": "12 dezembro 2026",
@@ -335,7 +375,7 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "guilherme.barreto23@gmail.com",
+        "email": "fabiban@yahoo.com.br",
         "horario": "07:00/13:00",
         "phone": "(48) 98866-0432",
         "pos_x": 9862,
@@ -345,7 +385,7 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "guilherme.barreto23@gmail.com",
+        "email": "fabiban@yahoo.com.br",
         "horario": "07:00/15:00",
         "phone": "(35) 99192-9393",
         "pos_x": 9862,
@@ -375,16 +415,6 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "fabiban@yahoo.com.br",
-        "horario": "08:00/13:00",
-        "phone": "(49) 99917-5310",
-        "pos_x": 92,
-        "profissional": "Fabiele Ogliari Bandeira",
-        "setor": "Alojamento Conjunto",
-        "tipo_turno": "Rotina - Alojamento Conjunto - Final de Semana"
-      },
-      {
-        "data": "12 dezembro 2026",
         "email": "guilherme.barreto23@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(51) 99299-5196",
@@ -402,46 +432,6 @@
         "profissional": "Tabata Simao Conrado",
         "setor": "Atendimento Pediátrico - Hospitalista e Enfermaria",
         "tipo_turno": "Plantão Pediátrico - Noturno"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "rfilipak@uol.com.br",
-        "horario": "08:00/08:00",
-        "phone": "(49) 99987-1234",
-        "pos_x": 1777,
-        "profissional": "Ricardo Marcelus Araujo Filipak",
-        "setor": "Cirurgia Pediátrica - Sobreaviso",
-        "tipo_turno": "Sobreaviso Cirurgia Pediátrica"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "rodrigo@ccto.com.br",
-        "horario": "08:00/08:00",
-        "phone": "(49) 99156-1330",
-        "pos_x": 2113,
-        "profissional": "Rodrigo  Sponchiado Rocha",
-        "setor": "Cirurgia Torácica - Sobreaviso",
-        "tipo_turno": "Cirurgia Torácica - Sobreaviso"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "leticia_mattiello@hotmail.com",
-        "horario": "08:00/08:00",
-        "phone": "(49) 99180-9914",
-        "pos_x": 2450,
-        "profissional": "Leticia Mattiello",
-        "setor": "Cirurgia Vascular - Sobreaviso",
-        "tipo_turno": "Vascular Sobreaviso"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "ferscort@gmail.com",
-        "horario": "08:00/08:00",
-        "phone": "(54) 98152-8500",
-        "pos_x": 2787,
-        "profissional": "Fernanda Scortegagna Annes",
-        "setor": "Endoscopia - Sobreaviso",
-        "tipo_turno": "Endoscopia - Sobreaviso"
       },
       {
         "data": "12 dezembro 2026",
@@ -715,16 +705,6 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "thiagomuniz@msn.com",
-        "horario": "08:30/09:30",
-        "phone": "(49) 98402-6207",
-        "pos_x": 8852,
-        "profissional": "Thiago Muniz de Lima",
-        "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
-        "tipo_turno": "Rotina Matutino - Final de Semana"
-      },
-      {
-        "data": "12 dezembro 2026",
         "email": "sabinobjunior@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(55) 99963-5179",
@@ -752,16 +732,6 @@
         "profissional": "Debora De Cesaro Rossetto",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
         "tipo_turno": "Noturno"
-      },
-      {
-        "data": "12 dezembro 2026",
-        "email": "thiagomuniz@msn.com",
-        "horario": "09:30/10:30",
-        "phone": "(49) 98402-6207",
-        "pos_x": 9188,
-        "profissional": "Thiago Muniz de Lima",
-        "setor": "Unidade de Terapia Intensiva (UTI) Adulto III",
-        "tipo_turno": "Rotina Matutino - Final de Semana"
       },
       {
         "data": "12 dezembro 2026",
@@ -815,7 +785,7 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "fabiban@yahoo.com.br",
+        "email": "guilherme.barreto23@gmail.com",
         "horario": "13:00/19:00",
         "phone": "(48) 98866-0432",
         "pos_x": 9862,
@@ -825,7 +795,7 @@
       },
       {
         "data": "12 dezembro 2026",
-        "email": "fabiban@yahoo.com.br",
+        "email": "guilherme.barreto23@gmail.com",
         "horario": "19:00/07:00",
         "phone": "(48) 98866-0432",
         "pos_x": 9862,
@@ -872,12 +842,42 @@
         "profissional": "Claudio Quinan Balestrin Neto",
         "setor": "Unidade de Terapia Intensiva (UTI) Adulto IV",
         "tipo_turno": "Plantão Noturno"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "fabiban@yahoo.com.br",
+        "horario": "07:00/08:00",
+        "phone": "(49) 99917-5310",
+        "pos_x": 8178,
+        "profissional": "Fabiele Ogliari Bandeira",
+        "setor": "Unidade de Cuidados Intermediários Neonatais - UCINCo E Sala de Parto",
+        "tipo_turno": "Rotina UCIN - Finais de Semana Matutino"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "thiagomuniz@msn.com",
+        "horario": "07:30/08:30",
+        "phone": "(49) 98402-6207",
+        "pos_x": 8515,
+        "profissional": "Thiago Muniz de Lima",
+        "setor": "Unidade de Terapia Intensiva (UTI) Adulto I",
+        "tipo_turno": "Rotina Matutino - Final de Semana"
+      },
+      {
+        "data": "12 dezembro 2026",
+        "email": "thiagomuniz@msn.com",
+        "horario": "08:30/09:30",
+        "phone": "(49) 98402-6207",
+        "pos_x": 8852,
+        "profissional": "Thiago Muniz de Lima",
+        "setor": "Unidade de Terapia Intensiva (UTI) Adulto II",
+        "tipo_turno": "Rotina Matutino - Final de Semana"
       }
     ],
     "total": 87
   },
   "data_atualizacao": "12/12/2026",
-  "hora_atualizacao": "04:52",
+  "hora_atualizacao": "06:47",
   "status_atualizacao": "sucesso",
   "ramais_hro": {
     "departments": [
